@@ -1,5 +1,9 @@
 # Graphrag Knowledge Base Planner Skill for ChatGPT/Codex
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A GraphRAG knowledge base planner skill for ChatGPT/Codex that plans a GraphRAG knowledge base from documents with entities, relations, and cited answers.
 
 This GraphRAG knowledge base planner is for creators and builders who use ChatGPT/Codex and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable GraphRAG knowledge base planner workflow instead of improvising each time.
